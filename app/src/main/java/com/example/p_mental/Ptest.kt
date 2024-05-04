@@ -54,7 +54,7 @@ class Ptest : AppCompatActivity() {
             val allQuestionsAnswered = questionList.all { question ->
                 question.selectedOption != null
             }
-
+            // dummy comment
             if (allQuestionsAnswered) {
 
                 // Initialize counters for each group of questions
