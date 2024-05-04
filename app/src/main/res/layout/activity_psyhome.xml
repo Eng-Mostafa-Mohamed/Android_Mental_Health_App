@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wallpaper2"
+    tools:context=".psyhome">
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="290px"
+        android:layout_height="120dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@drawable/logo3"
+        />
+    <Button
+        android:id="@+id/addingsessions"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@drawable/s3"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="120dp"
+        android:text="Adding a session"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        />
+
+    <Button
+        android:id="@+id/viewsession"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@drawable/s4"
+        app:layout_constraintTop_toBottomOf="@id/addingsessions"
+        android:layout_marginTop="60dp"
+        android:text="View Sessions"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        />
+    <Button
+        android:id="@+id/ourtherapist"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@drawable/s5"
+        app:layout_constraintTop_toBottomOf="@id/viewsession"
+        android:layout_marginTop="60dp"
+        android:text="Our Therapist"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        />
+    <Button
+    android:id="@+id/aboutus"
+    android:layout_width="350dp"
+    android:layout_height="100dp"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:background="@drawable/s6"
+    app:layout_constraintTop_toBottomOf="@id/ourtherapist"
+    android:layout_marginTop="60dp"
+    android:text="About us"
+    android:textAlignment="center"
+    android:textColor="@color/white"
+    android:textStyle="bold"
+    android:textSize="20dp"
+    />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <ImageView
+        android:id="@id/logo"
+        android:layout_width="400px"
+        android:layout_height="140dp"
+        android:src="@drawable/logo3"
+        android:layout_marginLeft="115sp"
+        android:layout_marginTop="-50px"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Our Psychotherapists"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:textColor="#00BCD4"
+        android:layout_marginTop="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="36dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/psychotherapist1"
+            android:scaleType="centerCrop"
+            android:contentDescription="Therapist Photo"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dr. Emily Johnson"
+                android:textColor="#BA40BD"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Specializes in cognitive-behavioral therapy. Over 10 years of experience helping individuals cope with anxiety, depression, and trauma."
+                android:textSize="16sp"
+                android:textColor="#03A9F4"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:layout_marginTop="16dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/psychotherapist2"
+            android:scaleType="centerCrop"
+            android:contentDescription="Therapist Photo"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dr. Michael Rodriguez"
+                android:textColor="#BA40BD"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Specializes in mindfulness-based therapy. Passionate about helping clients develop self-awareness and emotional resilience."
+                android:textSize="16sp"
+                android:textColor="#03A9F4"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/psychotherapist3"
+            android:scaleType="centerCrop"
+            android:contentDescription="Therapist Photo"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dr. Rodman Walsh"
+                android:textSize="20sp"
+                android:textColor="#BA40BD"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:textColor="#03A9F4"
+                android:layout_height="wrap_content"
+                android:text="My goal and hope for any client I work with is that they leave each session with valuable takeaways while having a chance to process thoughts and emotions."
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/psychotherapist4"
+            android:scaleType="centerCrop"
+            android:contentDescription="Therapist Photo"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dr. Alex"
+                android:textSize="20sp"
+                android:textColor="#BA40BD"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alex joined McKinsey for a fast-paced, impactful career and limitless learning opportunities. He has found that and ways to contribute to our diverse."
+                android:textSize="16sp"
+                android:textColor="#03A9F4"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>

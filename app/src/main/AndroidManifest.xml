@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo2"
+        android:label="Self Space"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.P_mental"
+        tools:targetApi="31">
+        <activity
+            android:name=".Psylogin"
+            android:exported="true" />
+        <activity
+            android:name=".MySessionsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".psysign"
+            android:exported="true" />
+        <activity
+            android:name=".AfterTest"
+            android:exported="true" />
+        <activity
+            android:name=".ViewPsy"
+            android:exported="true" />
+        <activity
+            android:name=".AboutUs"
+            android:exported="true" />
+        <activity
+            android:name=".SessionControlActivity"
+            android:exported="true" />
+        <activity
+            android:name=".psyhome"
+            android:exported="true" />
+        <activity
+            android:name=".userlogin"
+            android:exported="true" />
+        <activity
+            android:name=".begain2"
+            android:exported="true" />
+
+        <activity
+            android:name=".AddingAssession"
+            android:exported="true" />
+        <activity
+            android:name=".BookingAsession"
+            android:exported="true" />
+        <activity
+            android:name=".Ptest"
+            android:exported="true" />
+        <activity
+            android:name=".home"
+            android:exported="true" />
+        <activity
+            android:name=".forgetpass"
+            android:exported="true" />
+        <activity
+            android:name=".sign"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

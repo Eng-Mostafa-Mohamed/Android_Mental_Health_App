@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".begain2">
+
+    <ImageView
+        android:layout_width="400px"
+        android:layout_height="180dp"
+        android:src="@drawable/logo3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="200px"
+        tools:ignore="ContentDescription" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sign as "
+        android:id="@+id/as"
+        android:textSize="25dp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textStyle="bold"
+        android:layout_marginTop="670dp"
+        android:layout_marginLeft="30dp"
+        tools:ignore="MissingConstraints" />
+    <Button
+        android:id="@+id/sign_as_Psychotherapist"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/as"
+        android:textSize="14sp"
+        android:background="@drawable/s2"
+        android:text="Psychotherapist"/>
+
+    <Button
+        android:id="@+id/sign_as_user"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="user"
+        android:layout_marginLeft="40dp"
+        app:layout_constraintTop_toTopOf="@id/sign_as_Psychotherapist"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toEndOf="@id/sign_as_Psychotherapist"
+        android:textSize="18sp"
+        android:background="@drawable/s2"
+        android:layout_toEndOf="@id/sign_as_Psychotherapist"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

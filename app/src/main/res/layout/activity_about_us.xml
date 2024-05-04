@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutUs">
+    <ImageView
+        android:id="@id/logo"
+        android:layout_width="400px"
+        android:layout_height="180dp"
+        android:src="@drawable/logo3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="-40px"
+        tools:ignore="ContentDescription" />
+    <TextView
+        android:id="@+id/about_title"
+        android:textColor="#BA40BD"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="About Our Mental Health App"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/about_description"
+        android:layout_width="match_parent"
+        android:padding="15sp"
+        android:textColor="#03A9F4"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/about_title"
+        android:text="Our mental health app is designed to provide support, resources, and tools for individuals struggling with various mental health challenges. We aim to create a safe and inclusive space where users can find guidance, connect with others, and take steps towards improving their well-being."
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/mission_statement_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Our Mission"
+        android:textColor="#BA40BD"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/about_description"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/mission_statement"
+        android:textAlignment="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15sp"
+        android:textColor="#03A9F4"
+        android:textSize="20sp"
+        app:layout_constraintTop_toBottomOf="@id/mission_statement_title"
+        android:text="To empower individuals to take control of their mental health by providing accessible, evidence-based resources and fostering a supportive community environment."
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/team_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/mission_statement"
+        android:text="Our Team"
+        android:textColor="#BA40BD"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/team_description"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/team_title"
+        android:layout_height="wrap_content"
+        android:padding="15sp"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textColor="#03A9F4"
+        android:text="Our team is composed of passionate individuals with diverse backgrounds in psychology, technology, and design. Together, we are committed to leveraging our expertise to create a positive impact on mental health and well-being."
+        android:layout_marginTop="8dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

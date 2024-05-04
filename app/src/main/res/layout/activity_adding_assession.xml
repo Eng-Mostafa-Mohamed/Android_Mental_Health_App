@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/doctorNameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100sp"
+        android:autofillHints=""
+        android:background="@drawable/s1"
+        android:hint="Doctor Name"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#0097A7"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText,TextFields,VisualLintTextFieldSize" />
+
+    <EditText
+        android:id="@+id/dateEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10sp"
+        android:autofillHints=""
+        android:background="@drawable/s1"
+        android:hint="Session Date"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#00BCD4"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText,TextFields,TextContrastCheck,VisualLintTextFieldSize" />
+
+    <EditText
+        android:id="@+id/timeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10sp"
+        android:background="@drawable/s1"
+        android:hint="Session Time"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#0097A7"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText,TextFields,VisualLintTextFieldSize"
+        android:importantForAutofill="no" />
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="200sp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="90sp"
+        android:layout_marginTop="15sp"
+        android:background="@drawable/s2"
+        android:text="Add Session"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        tools:ignore="HardcodedText,TextContrastCheck" />
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679834041597",
+    "project_id": "mental-health-255bb",
+    "storage_bucket": "mental-health-255bb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679834041597:android:82519322d9f5c6e48ad294",
+        "android_client_info": {
+          "package_name": "com.example.p_mental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWzFnEp3aCGVIWdZGOJujUtQ9PVhmFKmM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

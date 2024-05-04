@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AfterTest">
+    <ImageView
+        android:id="@id/logo"
+        android:layout_width="400px"
+        android:layout_height="180dp"
+        android:src="@drawable/logo3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="-40px"
+        tools:ignore="ContentDescription" />
+    <TextView
+        android:id="@+id/about_title"
+        android:textColor="#3F51B5"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="YOUR Disturbances"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/DisturbancesrecyclerView"
+        app:layout_constraintTop_toBottomOf="@id/about_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="10sp"
+        android:layout_height="450sp"
+        tools:listitem="@layout/disturbancesitem" />
+    <Button
+        android:id="@+id/Re_analysis"
+        android:layout_width="140sp"
+        android:layout_height="40sp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/s2"
+        android:text="Re-analysis"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/DisturbancesrecyclerView"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+         />
+</androidx.constraintlayout.widget.ConstraintLayout>

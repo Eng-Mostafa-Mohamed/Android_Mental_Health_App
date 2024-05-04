@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+
+    <TextView
+        android:id="@+id/disturbanceNameTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="#BA40BD"
+        android:textColorHint="#BA40BD"
+        android:hint="Anxiety Disorder:"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/disturbanceDescriptionTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColorHint="#03A9F4"
+        android:hint="iDescription: Anxiety disorders involve excessive worry, fear, or nervousness that can interfere with daily life. Symptoms may include restlessness, difficulty concentrating, muscle tension, and sleep disturbances."
+        android:textColor="#03A9F4"/>
+
+</LinearLayout>
