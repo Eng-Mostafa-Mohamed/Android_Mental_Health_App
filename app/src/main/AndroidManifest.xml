@@ -6,62 +6,72 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@drawable/logo2"
+        android:icon="@drawable/logo3"
         android:label="Self Space"
         android:supportsRtl="true"
         android:theme="@style/Theme.P_mental"
         tools:targetApi="31">
+
         <activity
-            android:name=".Psylogin"
+            android:name=".our_therapist.screen.DisplayTherapistsActivity"
             android:exported="true" />
         <activity
-            android:name=".MySessionsActivity"
+            android:name=".admin.delete_therapist.DeleteTherapistActivity"
             android:exported="true" />
         <activity
-            android:name=".psysign"
+            android:name=".admin.add_therapist.AddTherapistActivity"
             android:exported="true" />
         <activity
-            android:name=".AfterTest"
+            android:name=".admin.get_user_disturbances.screen.Get_user_disturbances"
             android:exported="true" />
         <activity
-            android:name=".ViewPsy"
+            android:name=".admin.login.Psylogin"
             android:exported="true" />
         <activity
-            android:name=".AboutUs"
+            android:name=".sessions.usersessions.screen.MySessionsActivity"
             android:exported="true" />
         <activity
-            android:name=".SessionControlActivity"
+            android:name=".admin.sign_up.psysign"
             android:exported="true" />
         <activity
-            android:name=".psyhome"
-            android:exported="true" />
-        <activity
-            android:name=".userlogin"
-            android:exported="true" />
-        <activity
-            android:name=".begain2"
+            android:name=".disturbances.screen.AfterTest"
             android:exported="true" />
 
         <activity
-            android:name=".AddingAssession"
+            android:name=".about_us.AboutUs"
             android:exported="true" />
         <activity
-            android:name=".BookingAsession"
+            android:name=".sessions.session_admin.screen.SessionControlActivity"
             android:exported="true" />
         <activity
-            android:name=".Ptest"
+            android:name=".home.admin_home.psyhome"
             android:exported="true" />
         <activity
-            android:name=".home"
+            android:name=".user_login.userlogin"
             android:exported="true" />
         <activity
-            android:name=".forgetpass"
+            android:name=".splashscreen.splashsceen2"
             android:exported="true" />
         <activity
-            android:name=".sign"
+            android:name=".sessions.add_session.AddingAssession"
             android:exported="true" />
         <activity
-            android:name=".MainActivity"
+            android:name=".sessions.booking_session.screen.BookingAsession"
+            android:exported="true" />
+        <activity
+            android:name=".analysis_test.screen.Ptest"
+            android:exported="true" />
+        <activity
+            android:name=".home.screens.home"
+            android:exported="true" />
+        <activity
+            android:name=".forget_password.forgetpass"
+            android:exported="true" />
+        <activity
+            android:name=".user_signup.sign"
+            android:exported="true" />
+        <activity
+            android:name=".splashscreen.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

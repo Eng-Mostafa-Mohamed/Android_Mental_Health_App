@@ -11,7 +11,8 @@
         android:layout_height="wrap_content"
         android:text=" 1- Do you doubt the loyalty of friends?"
         android:textSize="20sp"
-        android:textColor="#5C5B5B"
+        android:layout_marginTop="10sp"
+        android:textColor="@color/white"
         android:fontFamily="sans-serif-medium"
         android:textStyle="bold" />
 
@@ -26,7 +27,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Yes"
-            android:textColor="#EFDA1D"
+            android:textColor="@color/white"
             android:textSize="25sp"
             tools:ignore="TouchTargetSizeCheck" />
 
@@ -35,7 +36,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="No"
-            android:textColor="#F44336"
+            android:textColor="@color/white"
             android:textSize="25sp"
             tools:ignore="TouchTargetSizeCheck" />
     </RadioGroup>

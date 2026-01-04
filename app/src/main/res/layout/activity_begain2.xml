@@ -4,8 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/background"
-    tools:context=".begain2">
+    android:background="@drawable/splasscreen"
+    tools:context=".splashscreen.splashsceen2">
 
     <ImageView
         android:layout_width="400px"
@@ -23,10 +23,10 @@
         android:id="@+id/as"
         android:textSize="25dp"
         app:layout_constraintStart_toStartOf="parent"
-        android:textColor="@color/white"
+        android:textColor="#1D2576"
         app:layout_constraintTop_toTopOf="parent"
         android:textStyle="bold"
-        android:layout_marginTop="670dp"
+        android:layout_marginTop="600dp"
         android:layout_marginLeft="30dp"
         tools:ignore="MissingConstraints" />
     <Button
@@ -38,9 +38,9 @@
         app:layout_constraintStart_toStartOf="parent"
         android:textColor="@color/white"
         app:layout_constraintTop_toBottomOf="@id/as"
-        android:textSize="14sp"
-        android:background="@drawable/s2"
-        android:text="Psychotherapist"/>
+        android:textSize="16sp"
+        android:background="@drawable/s3"
+        android:text="Therapist"/>
 
     <Button
         android:id="@+id/sign_as_user"
@@ -52,7 +52,7 @@
         android:textColor="@color/white"
         app:layout_constraintStart_toEndOf="@id/sign_as_Psychotherapist"
         android:textSize="18sp"
-        android:background="@drawable/s2"
+        android:background="@drawable/s3"
         android:layout_toEndOf="@id/sign_as_Psychotherapist"/>
 
 

@@ -4,7 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".AboutUs">
+    android:background="@drawable/background2"
+    tools:context=".about_us.AboutUs">
     <ImageView
         android:id="@id/logo"
         android:layout_width="400px"
@@ -17,7 +18,7 @@
         tools:ignore="ContentDescription" />
     <TextView
         android:id="@+id/about_title"
-        android:textColor="#BA40BD"
+        android:textColor="@color/white"
         app:layout_constraintTop_toBottomOf="@id/logo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -31,7 +32,7 @@
         android:id="@+id/about_description"
         android:layout_width="match_parent"
         android:padding="15sp"
-        android:textColor="#03A9F4"
+        android:textColor="@color/white"
         android:textAlignment="center"
         android:textSize="20sp"
         android:layout_height="wrap_content"
@@ -44,7 +45,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Our Mission"
-        android:textColor="#BA40BD"
+        android:textColor="@color/white"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -58,7 +59,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="15sp"
-        android:textColor="#03A9F4"
+        android:textColor="@color/white"
         android:textSize="20sp"
         app:layout_constraintTop_toBottomOf="@id/mission_statement_title"
         android:text="To empower individuals to take control of their mental health by providing accessible, evidence-based resources and fostering a supportive community environment."
@@ -70,7 +71,7 @@
         android:layout_height="wrap_content"
         app:layout_constraintTop_toBottomOf="@id/mission_statement"
         android:text="Our Team"
-        android:textColor="#BA40BD"
+        android:textColor="@color/white"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -85,7 +86,7 @@
         android:padding="15sp"
         android:textAlignment="center"
         android:textSize="20sp"
-        android:textColor="#03A9F4"
+        android:textColor="@color/white"
         android:text="Our team is composed of passionate individuals with diverse backgrounds in psychology, technology, and design. Together, we are committed to leveraging our expertise to create a positive impact on mental health and well-being."
         android:layout_marginTop="8dp" />
 </androidx.constraintlayout.widget.ConstraintLayout>

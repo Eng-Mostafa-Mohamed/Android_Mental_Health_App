@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="25dp">
+
+    <TextView
+        android:id="@+id/wName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:text="Name : "
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+    <TextView
+        android:id="@+id/textViewName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textColorHint="@color/white"
+        app:layout_constraintStart_toEndOf="@id/wName"
+        android:textColor="@color/white"
+        android:text="ahmed "
+        android:textStyle="italic"
+        android:layout_marginBottom="8dp"/>
+    <TextView
+        android:id="@+id/wMajor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:text="Major :  "
+        app:layout_constraintTop_toBottomOf="@id/wName"
+        app:layout_constraintStart_toStartOf="@id/wName"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:id="@+id/textViewMajor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/textViewName"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toEndOf="@id/wMajor"
+        android:text="ahmed is better  "
+        android:textStyle="italic"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:id="@+id/wemail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/wMajor"
+        app:layout_constraintStart_toStartOf="@id/wDescription"
+        android:textColor="@color/white"
+        android:text="Email : "
+        android:textStyle="bold"
+        android:textSize="14sp"/>
+    <TextView
+        android:id="@+id/textViewemail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/textViewMajor"
+        app:layout_constraintStart_toEndOf="@id/wemail"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:textStyle="italic"
+        android:text="ahmed is better  "
+        android:textSize="14sp"/>
+    <TextView
+        android:id="@+id/wDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/wemail"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="@id/wMajor"
+        android:text="Description : "
+        android:textStyle="bold"
+        android:textSize="14sp"/>
+    <TextView
+        android:id="@+id/textViewDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:textStyle="italic"
+        app:layout_constraintTop_toBottomOf="@id/wDescription"
+        app:layout_constraintStart_toStartOf="@id/wDescription"
+        android:text="ahmed is better  "
+        android:textSize="14sp"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

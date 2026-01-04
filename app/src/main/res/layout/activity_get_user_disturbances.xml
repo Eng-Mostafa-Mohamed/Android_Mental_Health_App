@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background2"
+    tools:context=".admin.get_user_disturbances.screen.Get_user_disturbances">
+
+
+    <EditText
+        android:id="@+id/user_email_edit_text"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_height="50sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="36dp"
+        android:hint="Enter user email"
+        android:background="@drawable/s1"
+        android:textAlignment="center"
+        android:inputType="textEmailAddress" />
+
+    <Button
+        android:id="@+id/retrieve_disturbances_button"
+        android:layout_width="170sp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/user_email_edit_text"
+        android:layout_below="@id/user_email_edit_text"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/s3"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Get Disturbances" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/get_user_DisturbancesrecyclerView"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/retrieve_disturbances_button"
+        android:layout_marginTop="30sp"
+        android:layout_height="550sp"
+        tools:listitem="@layout/disturbancesitem" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

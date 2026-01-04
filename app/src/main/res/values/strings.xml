@@ -3,7 +3,11 @@
     <string name="submit">Submit</string>
     <string name="submit_button_text">Submit</string>
     <string name="p1"> انت صاحب شخصيه بارنويديه</string>
-
+    <string name="styled_text">
+    <![CDATA[
+    <b>Bold Text</b> <i>Italic Text</i> <font color="#FF0000">Red Text</font>
+    ]]>
+</string>
     <string name="question_no_option">لا</string>
     <string name="question_yes_option">نعم</string>
     <string name="title"> اختبار تحليل الشخصية</string>

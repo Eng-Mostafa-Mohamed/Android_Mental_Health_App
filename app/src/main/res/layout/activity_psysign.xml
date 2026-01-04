@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/background"
+    android:background="@drawable/splasscreen"
     android:orientation="vertical"
     android:padding="16dp">
 
@@ -45,7 +45,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="90sp"
         android:layout_marginTop="15sp"
-        android:background="@drawable/s2"
+        android:background="@drawable/s3"
         android:text="Sign Up"
         android:textColor="@color/white"
         android:textSize="20sp"

@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@drawable/background"
+    android:background="@drawable/splasscreen"
     android:padding="16dp">
 
     <EditText
@@ -61,7 +61,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="90sp"
         android:layout_marginTop="15sp"
-        android:background="@drawable/s2"
+        android:background="@drawable/s3"
         android:text="Add Session"
         android:textColor="@color/white"
         android:textSize="20sp"

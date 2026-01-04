@@ -3,7 +3,7 @@
     android:layout_height="wrap_content"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
-    android:background="@drawable/s2"
+    android:background="@drawable/s3"
     android:layout_marginRight="10dp"
     android:layout_marginLeft="10dp"
     android:layout_marginTop="20dp"
@@ -85,10 +85,10 @@
         android:background="@drawable/s1"
         android:layout_height="wrap_content"
         android:text="Delete"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toEndOf="@id/doctorName"
         android:textSize="19dp"
-        android:textColor="#6495ED"
+        android:textColor="#585963"
         />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

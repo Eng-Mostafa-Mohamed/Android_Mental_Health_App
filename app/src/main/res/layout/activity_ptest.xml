@@ -3,8 +3,9 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/w4"
+     android:background="@drawable/background2"
     android:padding="16dp">
+
     <TextView
         android:layout_width="700px"
         android:layout_height="wrap_content"
@@ -12,7 +13,7 @@
         android:textSize="22sp"
         android:layout_marginLeft="50sp"
         android:textAlignment="center"
-        android:textColor="@color/teal_200"
+        android:textColor="@color/white"
         android:padding="15px"
         android:fontFamily="monospace"
         android:textStyle="bold"
@@ -32,9 +33,9 @@
         android:layout_below="@id/recyclerView"
         android:layout_marginLeft="30sp"
         android:layout_marginTop="15dp"
-        android:background="@drawable/s2"
+        android:background="@drawable/s1"
         android:text="Back"
-        android:textColor="@color/white"
+        android:textColor="#585963"
         android:textSize="18dp"
         tools:ignore="TouchTargetSizeCheck" />
 
@@ -45,9 +46,9 @@
         android:layout_below="@id/recyclerView"
         android:layout_marginLeft="220sp"
         android:layout_marginTop="15dp"
-        android:background="@drawable/s2"
+        android:background="@drawable/s1"
         android:text="Analysis"
-        android:textColor="@color/white"
+        android:textColor="#585963"
         android:textSize="18sp"
         tools:ignore="TouchTargetSizeCheck" />
 

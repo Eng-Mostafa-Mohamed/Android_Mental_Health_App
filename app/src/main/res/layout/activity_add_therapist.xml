@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splasscreen"
+    tools:context=".admin.add_therapist.AddTherapistActivity">
+    <EditText
+        android:id="@+id/editTextName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="30sp"
+        android:background="@drawable/s1"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#00BCD4"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:hint="Therapist Name" />
+
+    <EditText
+        android:id="@+id/editTextMajor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Therapist Major"
+        android:background="@drawable/s1"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#00BCD4"
+        android:textSize="20sp"
+        android:layout_marginTop="10sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editTextName" />
+
+    <EditText
+        android:id="@+id/editTextDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Therapist Description"
+        android:background="@drawable/s1"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#00BCD4"
+        android:textSize="20sp"
+        android:layout_marginTop="10sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editTextMajor" />
+    <EditText
+        android:id="@+id/editTextemail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Therapist Email"
+        android:background="@drawable/s1"
+        android:minHeight="58dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"
+        android:textColorHint="#00BCD4"
+        android:textSize="20sp"
+        android:layout_marginTop="10sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editTextDescription" />
+    <Button
+        android:id="@+id/buttonAddTherapist"
+        app:layout_constraintTop_toBottomOf="@id/editTextemail"
+        android:layout_width="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@drawable/s3"
+        android:layout_marginTop="10sp"
+        android:padding="15sp"
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:text="Add Therapist" />
+
+
+  </androidx.constraintlayout.widget.ConstraintLayout>
